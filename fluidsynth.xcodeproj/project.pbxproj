@@ -1,0 +1,112 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		4F86318B6B3E73741EA5E5B4 /* Project object */ = {
+			isa = PBXProject;
+			buildConfigurationList = E7A07E1B480FBA28F196A031;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			knownRegions = (en, Base);
+			mainGroup = 2A194240821007FC7DBC9BFF;
+			productRefGroup = C15644C847436C7336151320 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (9A8D424E307B4C1D004F9331 /* fluidsynth */);
+		};
+		2A194240821007FC7DBC9BFF = {
+			isa = PBXGroup;
+			children = (
+				D9456E1F7DF5C4AD72BE0755 /* ExternalLibrary.xcconfig */,
+				B17D7A1D27457BE6499471D4 /* provision-dylib.sh */,
+				C15644C847436C7336151320 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9A8D424E307B4C1D004F9331 /* fluidsynth */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F1FEA76013EC3F44C308D6F5;
+			buildPhases = (C4ED4CAD70ED57CA1705A115 /* Provision dynamic library */);
+			dependencies = ();
+			name = fluidsynth;
+			productName = fluidsynth;
+			productReference = 9A8D424F307B4C1D004F9331 /* libfluidsynth.dylib */;
+			productType = "com.apple.product-type.library.dynamic";
+			buildRules = ();
+		};
+		C4ED4CAD70ED57CA1705A115 /* Provision dynamic library */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = ();
+			inputPaths = ("$(SRCROOT)/../../base/xcode/provision-dylib.sh");
+			name = "Provision dynamic library";
+			outputPaths = ("$(TARGET_BUILD_DIR)/$(EXECUTABLE_PATH)");
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/bash;
+			shellScript = "/bin/bash \"$SCRIPT_INPUT_FILE_0\"\n";
+		};
+		F1FEA76013EC3F44C308D6F5 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (D262D77938ADD0CA7739A901, 537EB4C38F9183B837A6BC22);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E7A07E1B480FBA28F196A031 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (F183A409A81AB4688835AE14, 5B45D342CF1B19B93ABBF7CD);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F183A409A81AB4688835AE14 = {
+			isa = XCBuildConfiguration;
+			buildSettings = { SDKROOT = macosx; };
+			name = Debug;
+		};
+		5B45D342CF1B19B93ABBF7CD = {
+			isa = XCBuildConfiguration;
+			buildSettings = { SDKROOT = macosx; };
+			name = Release;
+		};
+		D262D77938ADD0CA7739A901 = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D9456E1F7DF5C4AD72BE0755;
+			buildSettings = { PORT_PACKAGE = port/audio/fluidsynth; };
+			name = Debug;
+		};
+		537EB4C38F9183B837A6BC22 = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D9456E1F7DF5C4AD72BE0755;
+			buildSettings = { PORT_PACKAGE = port/audio/fluidsynth; };
+			name = Release;
+		};
+		D9456E1F7DF5C4AD72BE0755 /* ExternalLibrary.xcconfig */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.xcconfig;
+			path = ../../base/xcode/ExternalLibrary.xcconfig;
+			sourceTree = "<group>";
+		};
+		B17D7A1D27457BE6499471D4 /* provision-dylib.sh */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.script.sh;
+			path = "../../base/xcode/provision-dylib.sh";
+			sourceTree = "<group>";
+		};
+		C15644C847436C7336151320 = {
+			isa = PBXGroup;
+			children = (9A8D424F307B4C1D004F9331 /* libfluidsynth.dylib */);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9A8D424F307B4C1D004F9331 = {
+			isa = PBXFileReference;
+			explicitFileType = compiled.mach-o.dylib;
+			includeInIndex = 0;
+			path = libfluidsynth.dylib;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+	};
+	rootObject = 4F86318B6B3E73741EA5E5B4 /* Project object */;
+}

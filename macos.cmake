@@ -1,0 +1,1 @@
+external_port_install_macos_library(libfluidsynth fluidsynth)
